@@ -1,0 +1,29 @@
+body {
+    font-family: "Indie Flower", cursive;
+  margin:0;
+  background-color:#ffffff; ;
+  color: #5C4033; }
+#header {
+    background-color:#EADDCA;
+  text-align: center;
+  color:#5C4033;
+}
+#intros {
+    background-color:#FAF9F6
+}
+#Primary {
+    background-color:#FFFFF0
+}
+#SweetTreats {
+    background-color: #C4A484
+}
+#Bev {
+    background-color:#F5DEB3;
+}
+#footer {
+    background-color:#EADDCA;
+  text-align: center;
+}
+* { margin:0;
+    padding:7px 0;
+}
